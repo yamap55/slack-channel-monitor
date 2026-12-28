@@ -1,4 +1,4 @@
-FROM denoland/deno:debian-2.9.8
+FROM denoland/deno:debian-2.9.10
 ENV DEBIAN_FRONTEND=noninteractive
 ENV TZ=Asia/Tokyo
 RUN echo $TZ > /etc/timezone
